@@ -101,6 +101,18 @@ void grados(vector<vector<int>> &lista_adyacencia)
     cout << endl;
 }
 
+void imprimir_matriz(vector<vector<int>> &A)
+{
+    for (size_t i = 0; i < A.size(); ++i)
+    {
+        for (size_t j = 0; j < A[i].size(); ++j)
+        {
+            cout << A[i][j] << " ";
+        }
+        cout << endl;
+    }
+}
+
 int main()
 {
     int vertices, marc = -1, sub_nodo_cont = 0, sub_aris_cont = 0, comp_conx = 0;
